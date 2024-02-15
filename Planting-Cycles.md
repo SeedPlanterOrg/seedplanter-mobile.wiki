@@ -1,13 +1,21 @@
 
 ## Planting cycles
+</br>
 
  refer to the timing and sequence of planting crops, which can vary based on the type of crop, local climate, and farming practices. These cycles are crucial for maximizing yield, maintaining soil health, and managing pests and diseases. Here are the main types of planting cycles:
 
-## Seasonal Planting: This cycle is based on the seasons—spring, summer, autumn, and winter. Farmers plant crops according to the season that suits the crop's growth requirements best. For example, wheat is often planted in the fall or spring, while corn is planted in the spring.
+## Seasonal Planting: 
+</br>
+This cycle is based on the seasons—spring, summer, autumn, and winter. Farmers plant crops according to the season that suits the crop's growth requirements best. For example, wheat is often planted in the fall or spring, while corn is planted in the spring.
 
-## Succession Planting: In this cycle, farmers plant new crops at regular intervals (every week, for example) rather than all at once. This approach ensures a continuous harvest over a longer period rather than a single, large harvest.
+## Succession Planting: 
+</br>
+In this cycle, farmers plant new crops at regular intervals (every week, for example) rather than all at once. This approach ensures a continuous harvest over a longer period rather than a single, large harvest.
 
-## Crop Rotation: This involves changing the type of crop planted in a particular field each season or year. Crop rotation helps manage soil fertility and reduce pest and disease problems. For example, a farmer might rotate between legumes, root crops, and leafy vegetables.
+## Crop Rotation: 
+</br>
+
+This involves changing the type of crop planted in a particular field each season or year. Crop rotation helps manage soil fertility and reduce pest and disease problems. For example, a farmer might rotate between legumes, root crops, and leafy vegetables.
 
 ## Interplanting (or Intercropping): This cycle involves growing two or more crops in close proximity. The goal is to maximize space and create beneficial interactions between the crops. For example, planting tall crops like corn with a lower-growing, shade-tolerant crop like spinach.
 
