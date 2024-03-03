@@ -37,3 +37,7 @@ Contains drivers, database connection, and environment files
 # /Backend/utils
 ### Description
 Contains utility functions and additional files that we need.
+
+# /Backend/resources
+### Description
+JSON files and static resources.
