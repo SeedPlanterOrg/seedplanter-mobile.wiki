@@ -1,6 +1,8 @@
 # /Backend/models
 ### file-naming: 
 plant-schema.js, garden-schema.js, journal-schema.js, user-schema.js
+### Descriptions:
+Contains schemas for data that is stored in the database.
 
 # /Backend/routes
 ### file-naming: 
@@ -28,6 +30,6 @@ Contains files that interact with external apis and supplementary files needed t
 ### Description:
 Contains drivers, database connection, and environment files
 
-# Backend/utils
+# /Backend/utils
 ### Description
 Contains utility functions.
