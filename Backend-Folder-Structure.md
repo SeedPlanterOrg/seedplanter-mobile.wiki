@@ -1,6 +1,6 @@
 # /Backend/models
 ### file-naming: 
-plant-schema.js, garden-schema.js, journal-schema.js, user-schema.js
+plant-schema.js, garden-schema.js, journal-schema.js, user-schema.js, chat-schema.js
 ### Description:
 Contains schemas for data that is stored in the database.
 
