@@ -20,7 +20,7 @@ The controller is responsible for handling the logic behind user inputs and acti
 
 # /Backend/api/...
 ### folder-naming: 
-/plants, /chatbot etc
+/api/plants, /api/chatbot, etc.
 
 ### Description:
 Contains files that interact with external apis and supplementary files needed to parse data and test.
