@@ -25,6 +25,10 @@ The controller is responsible for handling the logic behind user inputs and acti
 ### Description:
 Contains files that interact with external apis and supplementary files needed to parse data and test.
 
+# /Backend/middleware
+### Description:
+Contains all middleware functions - functions that get executed when a request is sent, and a response given. Will have access to the request object ( req ), the response object ( res ), and the next function in the application's request-response cycle. All error handlers, validators, and authenticators will reside here.
+
 # /Backend/config
 
 ### Description:
