@@ -32,4 +32,4 @@ Contains drivers, database connection, and environment files
 
 # /Backend/utils
 ### Description
-Contains utility functions.
+Contains utility functions and additional files that we need.
