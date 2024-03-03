@@ -3,14 +3,14 @@
 plant-schema.js, garden-schema.js, journal-schema.js, user-schema.js
 
 # /Backend/routes
-## file-naming: 
+### file-naming: 
 plant-router.js, user-router.js, chat-router.js
 
 ## Description:
 Routes define the relationship between the URLs (or endpoints) of your web application and the corresponding controllers that handle the requests. In other words, routes map URLs to specific controller functions.
 
 # /Backend/controllers
-## file-naming: 
+### file-naming: 
 user-controller.js, plant-controller.js, journal-controller.js, chat-controller.js
 
 ## Description: 
