@@ -1,24 +1,20 @@
 # /Backend/models
-## file-naming: 
-plant-schema.js, garden-schema.js, journal-schema.js, user-schema.js
+## file-naming: plant-schema.js, garden-schema.js, journal-schema.js, user-schema.js
 
 # /Backend/routes
-## file-naming
-plant-router.js, user-router.js
+## file-naming: plant-router.js, user-router.js, chat-router.js
 
 ## Description:
 Routes define the relationship between the URLs (or endpoints) of your web application and the corresponding controllers that handle the requests. In other words, routes map URLs to specific controller functions.
 
 # /Backend/controllers
-## file-naming: 
-user-controller.js, plant-controller.js, journal-controller.js, chat-controller.js
+## file-naming: user-controller.js, plant-controller.js, journal-controller.js, chat-controller.js
 
-##Description: 
+## Description: 
 The controller is responsible for handling the logic behind user inputs and actions. It acts as an intermediary between the data (model) and the presentation (view). In a web application, the controller receives the HTTP request, processes it, interacts with the data layer (e.g., querying the database), and sends an appropriate HTTP response back to the client.
 
-## /Backend/api/...
-## folder-naming: 
-/plants, /chatbot etc
+# /Backend/api/...
+## folder-naming: /plants, /chatbot etc
 
 ##Description:
 Contains files that interact with external apis and supplementary files needed to parse data and test.
