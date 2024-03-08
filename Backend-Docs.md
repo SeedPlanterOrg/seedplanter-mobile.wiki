@@ -27,6 +27,7 @@ The catalog-router is responsible for get information from our MongoDB database 
 * [Mongoose](https://mongoosejs.com/docs/api/mongoose.html)
 * [Perianal](https://perenual.com/)
 
+***
 
 ## RESTFUL API 
 The RESTFUL API has to parts one on the frontend and one on the backend. It is what connects the server with the application. It is in charge of managing the traffic between client and server. On the backend the RESTFUL API hands off the works to designated server routes. On the front end it consists of fetch requests to the server. Our RESTFUL API lives in the `utils/http` folder. Currently there are two functions
@@ -35,6 +36,14 @@ The RESTFUL API has to parts one on the frontend and one on the backend. It is w
 * `findPlantById(id)`: Get a plant based on the ID.
 
 ### How to use the functions
-All these functions are asynchronous which means they return promises that can't be used in synchronous code. When you call 
+All these functions are asynchronous which means they return promises that can't be used in synchronous code. To handle this use the functions `useEffect` and `useState`, an example of using them is below: 
+> [Example](https://medium.com/@loons.create/react-hooks-how-to-use-usestate-and-useeffect-example-914c161df34d)
+### **Pitfalls**
+Testing the RESTFUL API can be tricky due to the fact most developers have there dev environments configured to run on local host. However we are making a mobile app so in order to test our code in an app environment we use expo. Expo either uses your phone or an emulator to host the app. **BUT** the backend lives separately of the frontend, in other words it exists outside of expos environment. So in order to the REST API that is deployed with expo you need to have the backend node server deployed. In addition, since you will not be using local hosts all the `http` functions must be configured to fetch from where the server lives. These URLs should be in '.env' files as well since the test server is exposed. The `server.js` must be configured to accept request from an outside client as well. 
+### Hosts 
+Hosting a the node server for the project is not easy. Using your dev machine is difficult due to the in place fire walls and commercial setup of it. Using and AWS Ec2 instance is easier and free but still requires you to configure the server. Docker is worth exploring, but for development and testing **Render** is a good option. It doesn't give your server a lot of power but it handles the setup and deployment for you. Most of all its free. 
+* [Render](https://render.com/) 
+* [Setup](https://www.youtube.com/watch?v=yln_CffenYw)
+* [Render Docs](https://docs.render.com/)
 
 
