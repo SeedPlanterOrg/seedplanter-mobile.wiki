@@ -1,4 +1,4 @@
-## Frontend .env example:
+## Frontend .env Example:
 
 Add a .env in the following format in the /Frontend.
 Use EXPO_PUBLIC so that expo can read env variables.
@@ -12,7 +12,7 @@ example usage (no imports needed):
 
 `const PORT = process.env.EXPO_PUBLIC_PORT;`
 
-## Backend .env example:
+## Backend .env Example:
 
 Add a .env in the following format in /Backend folder.
 
